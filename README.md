@@ -1,3 +1,5 @@
 # StarCreator
 
-This is a new project.
+C# / .NET Program
+
+Create stars of any size, and quantity.
